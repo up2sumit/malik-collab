@@ -336,11 +336,11 @@ function Partner() {
       <path d="M30 430V382A60 60 0 0 1 150 382V430Z" fill={water} />
       <path d="M250 430V382A60 60 0 0 1 370 382V430Z" fill={water} />
       <rect x="-10" y="318" width="420" height="12" fill={C.forestDeep} />
-      <path d="M52 318V298A14 14 0 0 1 80 298V318Z" fill={C.terracotta} />
-      <circle cx="66" cy="278" r="11" fill={C.terracotta} />
-      <path d="M320 318V298A14 14 0 0 1 348 298V318Z" fill={C.amber} />
-      <circle cx="334" cy="278" r="11" fill={C.amber} />
-      <path d="M92 306H308" stroke={C.cream} strokeWidth="3" strokeLinecap="round" strokeDasharray="1 11" opacity="0.9" />
+      <path d="M44 318V274A26 26 0 0 1 96 274V318Z" fill={C.terracotta} />
+      <circle cx="70" cy="222" r="20" fill={C.terracotta} />
+      <path d="M304 318V266A26 26 0 0 1 356 266V318Z" fill={C.amber} />
+      <circle cx="330" cy="214" r="20" fill={C.amber} />
+      <path d="M112 306H288" stroke={C.cream} strokeWidth="3" strokeLinecap="round" strokeDasharray="1 11" opacity="0.9" />
     </>
   );
 }
