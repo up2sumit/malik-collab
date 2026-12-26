@@ -19,5 +19,6 @@ Everything here is intentionally a placeholder. None of it should reach real vis
 - [ ] Create a Resend account, verify the sending domain, set `RESEND_API_KEY`, `SUBMISSIONS_TO_EMAIL`, `SUBMISSIONS_FROM_EMAIL`.
 - [ ] Set `NEXT_PUBLIC_SITE_URL` to the production domain.
 - [ ] Replace the in-memory rate limiter with a shared store if traffic or abuse warrants it.
-- [ ] Add an Open Graph image (`src/app/opengraph-image.*`) and favicon set.
+- [x] Open Graph / Twitter image (`npm run og`). Regenerate when the brand name or logo is final.
+- [ ] Favicon set from the final logo (current `src/app/favicon.ico` is the scaffold default); swap the header `Logo.tsx` mark for the new one.
 - [ ] No log-in: the mockup's "Log In" link is intentionally omitted because there is no authentication.

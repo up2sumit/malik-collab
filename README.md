@@ -87,6 +87,10 @@ Every photograph position is a named *slot*. Until you register a real photo, th
 
 Use properly licensed photography only, with natural light and skin and no AI-generated faces. Set `width`/`height` to the real pixel size so the layout never shifts.
 
+### Social share image
+
+`src/app/opengraph-image.png` and `twitter-image.png` (1200x630) are generated, not hand-edited. After changing the logo (`docs/brand/logo-mark.svg`), the name, tagline or hero copy, run `npm run og` and commit the result. Set `NEXT_PUBLIC_SITE_URL` in production so the image URL in the page metadata is absolute and correct.
+
 ## Design system
 
 Tokens live in `src/app/globals.css` (`@theme`): cream, sand, forest, sage, terracotta, amber, ink. Type is Manrope (headings), DM Sans (body) and Instrument Serif italic (one emphasised word per heading), all self-hosted.

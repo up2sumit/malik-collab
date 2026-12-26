@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="280 265 693 723" role="img" aria-label="Arch and circle mark">
+  <!--
+    Source of truth for the logo mark, traced from the chosen concept and
+    regularised: true circle, one corner radius on all four feet, symmetric arch.
+    Colours: forest #2D493C, terracotta #B85D3C. The overlap is knocked out to
+    whatever sits behind the mark.
+  -->
+  <defs>
+    <mask id="without-circle" maskUnits="userSpaceOnUse" x="260" y="245" width="740" height="760">
+      <rect x="260" y="245" width="740" height="760" fill="#fff"/>
+      <circle cx="740" cy="498" r="233" fill="#000"/>
+    </mask>
+    <mask id="without-arch" maskUnits="userSpaceOnUse" x="260" y="245" width="740" height="760">
+      <rect x="260" y="245" width="740" height="760" fill="#fff"/>
+      <path id="arch-shape" d="M294 988A14 14 0 0 1 280 974V722A280 280 0 0 1 840 722V974A14 14 0 0 1 826 988H692A14 14 0 0 1 678 974V815A118 118 0 0 0 442 815V974A14 14 0 0 1 428 988Z" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M294 988A14 14 0 0 1 280 974V722A280 280 0 0 1 840 722V974A14 14 0 0 1 826 988H692A14 14 0 0 1 678 974V815A118 118 0 0 0 442 815V974A14 14 0 0 1 428 988Z" fill="#2D493C" mask="url(#without-circle)"/>
+  <circle cx="740" cy="498" r="233" fill="#B85D3C" mask="url(#without-arch)"/>
+</svg>
