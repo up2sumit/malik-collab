@@ -23,7 +23,7 @@ export default function CollaborationsPage() {
           <h2 id="sports-title" className="sr-only">
             Sports categories
           </h2>
-          <ul className="grid grid-cols-2 gap-4 md:grid-cols-4">
+          <ul className="grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4">
             {sports.map((sport, i) => (
               <li key={sport.slug} className={i % 3 === 0 ? "md:translate-y-6" : ""}>
                 <Link href={`/sports/${sport.slug}`} className="group relative block aspect-[3/4] overflow-hidden shape-soft">

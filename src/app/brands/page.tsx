@@ -5,6 +5,7 @@ import { CtaBand } from "@/components/ui/CtaBand";
 import { Faq } from "@/components/ui/Faq";
 import { Icon } from "@/components/ui/Icon";
 import { PageHero } from "@/components/ui/PageHero";
+import { Scene } from "@/components/media/Scene";
 import { Reveal } from "@/components/ui/Reveal";
 import { brandFaq, brandProcess } from "@/lib/content";
 
@@ -30,6 +31,11 @@ export default function BrandsPage() {
               Brief template
             </Link>
           </>
+        }
+        aside={
+          <div className="shape-leaf grain relative aspect-[5/4] overflow-hidden">
+            <Scene variant="hero" />
+          </div>
         }
       />
 

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { PageHero } from "@/components/ui/PageHero";
+import { Scene } from "@/components/media/Scene";
 import { Reveal } from "@/components/ui/Reveal";
 import { site } from "@/lib/site";
 
@@ -24,6 +25,11 @@ export default function AboutPage() {
         eyebrow={`About ${site.name}`}
         title={<>Sport is better when the people who play it are <span className="serif-em text-terracotta">heard</span></>}
         lead="We connect sports creators and the brands that back them, and we try to make that relationship fair, clear and good for the audience."
+        aside={
+          <div className="shape-leaf grain relative aspect-[5/4] overflow-hidden">
+            <Scene variant="group" />
+          </div>
+        }
       />
       <section aria-labelledby="principles-title" className="section bg-cream pt-6">
         <div className="wrap">
