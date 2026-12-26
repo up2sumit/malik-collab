@@ -60,7 +60,10 @@ const organizationJsonLd = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang={site.locale} className={`${manrope.variable} ${dmSans.variable} ${instrument.variable}`}>
+    // suppressHydrationWarning applies to this element's own attributes only. Browser extensions
+    // (and our HydrationMarker) add attributes to <html> before React hydrates, which would otherwise
+    // log a mismatch error in development. Mismatches anywhere else are still reported.
+    <html lang={site.locale} className={`${manrope.variable} ${dmSans.variable} ${instrument.variable}`} suppressHydrationWarning>
       <body className="flex min-h-dvh flex-col">
         <a
           href="#main"
