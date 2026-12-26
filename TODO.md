@@ -4,7 +4,7 @@ Everything here is intentionally a placeholder. None of it should reach real vis
 
 ## Content and brand
 - [ ] **Brand name.** "SportCollab" comes from the design mockup. Confirm it is available and trademark-clear, then change `site.name` in `src/lib/site.ts`.
-- [ ] **Photography.** All images are vector stand-ins. Register licensed photos in `src/lib/photos.ts` (see README, "Replacing images").
+- [ ] **Photography.** All images are geometric poster stand-ins. Register licensed photos in `src/lib/photos.ts` (see README, "Replacing images").
 - [ ] **Stories.** The four stories in `src/lib/content.ts` are samples, hidden in production. Replace with real, approved stories and set `demo: false`.
 - [ ] **Showcase.** The six tiles are samples. Add real public links and set `demo: false`.
 - [ ] **Partner logos.** None are shown. Add confirmed partners only, with permission.

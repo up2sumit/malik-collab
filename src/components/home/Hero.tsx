@@ -2,15 +2,11 @@ import Link from "next/link";
 import { Photo } from "@/components/media/Photo";
 import { Icon, type IconName } from "@/components/ui/Icon";
 import { Parallax } from "@/components/ui/Parallax";
-import { Ridge, ridges } from "@/components/ui/Wave";
 import { hero } from "@/lib/content";
 
 export function Hero() {
   return (
     <section aria-labelledby="hero-title" className="relative overflow-hidden pb-20 pt-[calc(var(--header-h)+2rem)] lg:pb-28 lg:pt-[calc(var(--header-h)+3.5rem)]">
-      {/* Background: soft landscape ridge */}
-      <Ridge points={ridges.hero} height={220} className="pointer-events-none absolute inset-x-0 bottom-0 h-40 w-full text-sage/25 lg:h-56" />
-
       <div className="wrap relative grid items-center gap-x-8 gap-y-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)] lg:grid-rows-[auto_auto]">
         <div className="relative z-10 lg:col-start-1 lg:row-start-1 lg:self-end">
           <p className="t-eyebrow fade-up flex items-center gap-3 text-ink/80" style={{ "--d": "0ms" } as React.CSSProperties}>

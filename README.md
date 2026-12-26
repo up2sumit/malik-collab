@@ -6,7 +6,7 @@ A responsive collaboration site for sports creators and brands. Warm, editorial,
 
 More screenshots (desktop, tablet, mobile) are in [`docs/screenshots`](docs/screenshots).
 
-> **Before launch, read [`TODO.md`](TODO.md).** The site ships with clearly marked placeholders: vector stand-ins for photography, sample stories, no partner logos and template legal text. Nothing is fabricated for production visitors: sample content is hidden in production builds unless you opt in.
+> **Before launch, read [`TODO.md`](TODO.md).** The site ships with clearly marked placeholders: geometric poster stand-ins for photography, sample stories, no partner logos and template legal text. Nothing is fabricated for production visitors: sample content is hidden in production builds unless you opt in.
 
 ## Quick start
 
@@ -75,7 +75,7 @@ docs/screenshots/         Mobile, tablet, desktop captures
 
 ### Replacing images
 
-Every photograph position is a named *slot*. Until you register a real photo, the slot renders a vector scene so layouts, crops and colour balance are reviewable.
+Every photograph position is a named *slot*. Until you register a real photo, the slot renders a geometric poster so layouts, crops and colour balance are reviewable.
 
 1. Put the file in `public/photos/` (WebP or AVIF; JPEG is fine, Next.js converts on request).
 2. Register it in `src/lib/photos.ts`:
