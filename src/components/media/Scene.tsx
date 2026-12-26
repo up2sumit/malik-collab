@@ -11,7 +11,8 @@ export type SceneVariant =
   | "cricket"
   | "football"
   | "group"
-  | "apply";
+  | "apply"
+  | "partner";
 
 /* Brand colours used by the posters (mirrors the tokens in globals.css). */
 const C = {
@@ -320,6 +321,30 @@ function Apply() {
   );
 }
 
+/** A two-arch bridge between a creator and a brand, with the sun setting behind it. */
+function Partner() {
+  const water = "#9BB9B1";
+  return (
+    <>
+      <rect width={WIDTH} height={HEIGHT} fill="#D3E2DA" />
+      <circle cx={CX} cy="236" r="96" fill={C.amberLight} />
+      <circle cx={CX} cy="236" r="130" fill="none" stroke={C.forest} strokeWidth="1.5" opacity="0.2" />
+      <circle cx={CX} cy="236" r="166" fill="none" stroke={C.forest} strokeWidth="1.5" opacity="0.12" />
+      <rect x="-10" y="428" width="420" height="82" fill="#5F8A85" />
+      <path d="M-10 440H410M-10 462H410M-10 484H410" stroke={C.cream} strokeWidth="2" strokeDasharray="14 22" opacity="0.5" />
+      <rect x="-10" y="326" width="420" height="104" fill={C.forest} />
+      <path d="M30 430V382A60 60 0 0 1 150 382V430Z" fill={water} />
+      <path d="M250 430V382A60 60 0 0 1 370 382V430Z" fill={water} />
+      <rect x="-10" y="318" width="420" height="12" fill={C.forestDeep} />
+      <path d="M52 318V298A14 14 0 0 1 80 298V318Z" fill={C.terracotta} />
+      <circle cx="66" cy="278" r="11" fill={C.terracotta} />
+      <path d="M320 318V298A14 14 0 0 1 348 298V318Z" fill={C.amber} />
+      <circle cx="334" cy="278" r="11" fill={C.amber} />
+      <path d="M92 306H308" stroke={C.cream} strokeWidth="3" strokeLinecap="round" strokeDasharray="1 11" opacity="0.9" />
+    </>
+  );
+}
+
 interface SceneProps {
   variant: SceneVariant;
   className?: string;
@@ -354,6 +379,7 @@ export function Scene({ variant, className }: SceneProps) {
       {variant === "hero" && <Hero uid={uid} />}
       {variant === "group" && <Group />}
       {variant === "apply" && <Apply />}
+      {variant === "partner" && <Partner />}
     </svg>
   );
 }

@@ -9,7 +9,7 @@ export interface PhotoAsset {
 }
 
 /** Posters that stand in for a sport photo. The others are graphic-only and never take a photo. */
-type SportScene = Exclude<SceneVariant, "hero" | "group" | "apply">;
+type SportScene = Exclude<SceneVariant, "hero" | "group" | "apply" | "partner">;
 
 export type PhotoSlot =
   | "hero-portrait"
