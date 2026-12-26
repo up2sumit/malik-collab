@@ -87,6 +87,10 @@ Every photograph position is a named *slot*. Until you register a real photo, th
 
 Use properly licensed photography only, with natural light and skin and no AI-generated faces. Set `width`/`height` to the real pixel size so the layout never shifts.
 
+### Logo and icons
+
+The mark lives in `docs/brand/logo-mark.svg`; the same paths are in `src/components/layout/Logo.tsx` (`tone="color"` on light, `"reverse"` on dark) and `src/app/icon.svg` (favicon). After editing `icon.svg`, run `npm run icons` to regenerate `favicon.ico` and `apple-icon.png`.
+
 ### Social share image
 
 `src/app/opengraph-image.png` and `twitter-image.png` (1200x630) are generated, not hand-edited. After changing the logo (`docs/brand/logo-mark.svg`), the name, tagline or hero copy, run `npm run og` and commit the result. Set `NEXT_PUBLIC_SITE_URL` in production so the image URL in the page metadata is absolute and correct.

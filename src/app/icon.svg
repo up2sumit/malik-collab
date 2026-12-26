@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!--
+    Favicon: the logo mark, reversed, on a forest tile. A solid tile stays legible
+    on light and dark browser chrome. Paths match docs/brand/logo-mark.svg.
+    Regenerate favicon.ico and apple-icon.png after editing: npm run icons
+  -->
+  <rect width="64" height="64" rx="14" fill="#2D493C"/>
+  <g transform="translate(10.93 10.02) scale(0.0608) translate(-280 -265)">
+    <path fill="#F7F1E8" d="M294 988A14 14 0 0 1 280 974V722A280 280 0 0 1 512.88 445.99A233 233 0 0 0 839.68 708.6A280 280 0 0 1 840 722V974A14 14 0 0 1 826 988H692A14 14 0 0 1 678 974V815A118 118 0 0 0 442 815V974A14 14 0 0 1 428 988Z"/>
+    <path fill="#D88750" d="M512.88 445.99A233 233 0 1 1 839.68 708.6A280 280 0 0 0 512.88 445.99Z"/>
+  </g>
+</svg>

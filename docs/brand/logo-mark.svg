@@ -2,19 +2,10 @@
   <!--
     Source of truth for the logo mark, traced from the chosen concept and
     regularised: true circle, one corner radius on all four feet, symmetric arch.
-    Colours: forest #2D493C, terracotta #B85D3C. The overlap is knocked out to
-    whatever sits behind the mark.
+    The overlap is a real hole (no masks), so the mark works on any background.
+    Colours: forest #2D493C, terracotta #B85D3C.
+    Keep src/components/layout/Logo.tsx and src/app/icon.svg in step with these paths.
   -->
-  <defs>
-    <mask id="without-circle" maskUnits="userSpaceOnUse" x="260" y="245" width="740" height="760">
-      <rect x="260" y="245" width="740" height="760" fill="#fff"/>
-      <circle cx="740" cy="498" r="233" fill="#000"/>
-    </mask>
-    <mask id="without-arch" maskUnits="userSpaceOnUse" x="260" y="245" width="740" height="760">
-      <rect x="260" y="245" width="740" height="760" fill="#fff"/>
-      <path id="arch-shape" d="M294 988A14 14 0 0 1 280 974V722A280 280 0 0 1 840 722V974A14 14 0 0 1 826 988H692A14 14 0 0 1 678 974V815A118 118 0 0 0 442 815V974A14 14 0 0 1 428 988Z" fill="#000"/>
-    </mask>
-  </defs>
-  <path d="M294 988A14 14 0 0 1 280 974V722A280 280 0 0 1 840 722V974A14 14 0 0 1 826 988H692A14 14 0 0 1 678 974V815A118 118 0 0 0 442 815V974A14 14 0 0 1 428 988Z" fill="#2D493C" mask="url(#without-circle)"/>
-  <circle cx="740" cy="498" r="233" fill="#B85D3C" mask="url(#without-arch)"/>
+  <path fill="#2D493C" d="M294 988A14 14 0 0 1 280 974V722A280 280 0 0 1 512.88 445.99A233 233 0 0 0 839.68 708.6A280 280 0 0 1 840 722V974A14 14 0 0 1 826 988H692A14 14 0 0 1 678 974V815A118 118 0 0 0 442 815V974A14 14 0 0 1 428 988Z"/>
+  <path fill="#B85D3C" d="M512.88 445.99A233 233 0 1 1 839.68 708.6A280 280 0 0 0 512.88 445.99Z"/>
 </svg>

@@ -20,5 +20,6 @@ Everything here is intentionally a placeholder. None of it should reach real vis
 - [ ] Set `NEXT_PUBLIC_SITE_URL` to the production domain.
 - [ ] Replace the in-memory rate limiter with a shared store if traffic or abuse warrants it.
 - [x] Open Graph / Twitter image (`npm run og`). Regenerate when the brand name or logo is final.
-- [ ] Favicon set from the final logo (current `src/app/favicon.ico` is the scaffold default); swap the header `Logo.tsx` mark for the new one.
+- [x] Header/footer logo and favicon set use the new mark. Regenerate with `npm run icons` and `npm run og` if the logo changes.
+- [ ] Add a web app manifest with 192/512 px icons if you want the site installable.
 - [ ] No log-in: the mockup's "Log In" link is intentionally omitted because there is no authentication.
