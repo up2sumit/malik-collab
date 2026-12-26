@@ -8,13 +8,16 @@ export interface PhotoAsset {
   height: number;
 }
 
+/** Posters that stand in for a sport photo. The others are graphic-only and never take a photo. */
+type SportScene = Exclude<SceneVariant, "hero" | "group" | "apply">;
+
 export type PhotoSlot =
   | "hero-portrait"
   | "hero-cycling"
   | "hero-basketball"
   | "hero-surfing"
   | "closing-group"
-  | `sport-${SceneVariant}`;
+  | `sport-${SportScene}`;
 
 /**
  * Register real, licensed photographs here, keyed by slot. Any slot with no

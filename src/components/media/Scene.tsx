@@ -10,7 +10,8 @@ export type SceneVariant =
   | "outdoor"
   | "cricket"
   | "football"
-  | "group";
+  | "group"
+  | "apply";
 
 /* Brand colours used by the posters (mirrors the tokens in globals.css). */
 const C = {
@@ -302,6 +303,23 @@ function Group() {
   );
 }
 
+/** An open doorway (the logo's arch) with the sun behind it and a path leading in: an invitation. */
+function Apply() {
+  return (
+    <>
+      <rect width={WIDTH} height={HEIGHT} fill="#F0D3B6" />
+      <circle cx={CX} cy="222" r="150" fill="none" stroke={C.forest} strokeWidth="1.5" opacity="0.18" />
+      <circle cx={CX} cy="222" r="118" fill="none" stroke={C.forest} strokeWidth="1.5" opacity="0.28" />
+      <circle cx={CX} cy="222" r="92" fill={C.terracotta} />
+      <rect y="430" width={WIDTH} height="80" fill="#E3C6A3" />
+      <path d="M110 430V340A90 90 0 0 1 290 340V430Z" fill={C.forest} />
+      <path d="M160 430V382A40 40 0 0 1 240 382V430Z" fill={C.amberLight} />
+      <path d="M160 430H240L300 510H100Z" fill={C.cream} opacity="0.85" />
+      <path d="M200 440v54" stroke="#E3C6A3" strokeWidth="3" strokeLinecap="round" strokeDasharray="1 9" />
+    </>
+  );
+}
+
 interface SceneProps {
   variant: SceneVariant;
   className?: string;
@@ -335,6 +353,7 @@ export function Scene({ variant, className }: SceneProps) {
       {variant === "football" && <Football />}
       {variant === "hero" && <Hero uid={uid} />}
       {variant === "group" && <Group />}
+      {variant === "apply" && <Apply />}
     </svg>
   );
 }
